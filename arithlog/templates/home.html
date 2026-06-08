@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html class="h-100">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--以上用以适应Bootstrap-->
+    <title>Home - Arithlog</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='bootstrap/css/bootstrap.min.css')}}">
+</head>
+
+<body class="d-flex flex-column h-100">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Web Site Navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">Arithlog</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar"
+                aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="flex-shrink-0">
+        <section class="py-5 text-center container">
+            <div class="row py-lg-5">
+                <div class="col-lg-6 col-md-8 mx-auto">
+                    <h1 class="fw-light">算术使博客</h1>
+                    <p class="lead text-body-secondary">
+                        虽然很想放点什么，但是确实这里啥都没有（摊手）<br>
+                        具体的功能仍在开发中，点击查看项目地址。<br>
+                    </p>
+                    <p>
+                        <a href="https://github.com/0hoster/arithlog" class="btn btn-primary my-2">GitHub</a>
+                        <a href="#" class="btn btn-secondary my-2">随便点</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="container footer mt-auto py-3 bg-body-tertiary">
+        <p class="float-end">wuw?</p>
+        <p>
+        Created by the 蓝星算术使 · © 2025 
+        </p>
+    </footer>
+    <script src="{{ url_for('static', filename='bootstrap/js/bootstrap.bundle.min.js')}}"></script>
+</body>
+
+</html>
